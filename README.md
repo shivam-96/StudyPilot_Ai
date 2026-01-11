@@ -341,7 +341,7 @@ Success: Emerald (#10B981)
 
 ---
 
-## 🚧 Future Enhancements
+## 🚧 Future Enhancements (RND in works)
 
 - [ ] YouTube transcript ingestion
 - [ ] Learning analytics dashboard
